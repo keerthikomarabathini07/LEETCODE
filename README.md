@@ -18,6 +18,7 @@
 | [0075-sort-colors](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -142,6 +143,7 @@
 | [0013-roman-to-integer](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0268-missing-number) |
@@ -262,4 +264,8 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0238-product-of-array-except-self) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
