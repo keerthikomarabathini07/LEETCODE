@@ -9,6 +9,7 @@
 | [0027-remove-element](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0048-rotate-image](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -27,6 +28,7 @@
 | [0007-reverse-integer](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0189-rotate-array) |
@@ -212,4 +214,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0005-longest-palindromic-substring) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
