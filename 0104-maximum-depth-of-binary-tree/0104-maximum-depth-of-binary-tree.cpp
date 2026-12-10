@@ -16,9 +16,23 @@ public:
             return 0;
         }
         
-        int leftDepth = maxDepth(root->left);
-        int rightDepth = maxDepth(root->right);
+        queue<TreeNode*> q;
+        q.push(root);
+        int depth = 0;
         
-        return 1 + max(leftDepth, rightDepth);
+        while (!q.empty()) {
+            int levelSize = q.size();
+            depth++;
+            
+            for (int i = 0; i < levelSize; ++i) {
+                TreeNode* curr = q.front();
+                q.pop();
+                
+                if (curr->left) q.push(curr->left);
+                if (curr->right) q.push(curr->right);
+            }
+        }
+        
+        return depth;
     }
 };
