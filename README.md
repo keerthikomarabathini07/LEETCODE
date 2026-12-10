@@ -81,6 +81,7 @@
 | [0242-valid-anagram](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0680-valid-palindrome-ii](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0680-valid-palindrome-ii) |
 ## Binary Search
@@ -134,6 +135,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0912-sort-an-array) |
 ## Greedy
 |  |
@@ -158,6 +160,7 @@
 | [0268-missing-number](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
@@ -302,4 +305,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
