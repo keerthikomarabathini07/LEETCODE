@@ -28,6 +28,7 @@
 | [0347-top-k-frequent-elements](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -149,6 +150,7 @@
 | [0268-missing-number](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0560-subarray-sum-equals-k](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -264,6 +266,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/keerthikomarabathini07/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
 |  |
 | ------- |
